@@ -43,6 +43,11 @@ SRP (Secure Remote Password) login is not supported. There are currently no publ
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+
+### **WORK IN PROGRESS**
+- (bolliy) Adapter requires node.js >= 22.12 now.
+- (bolliy) fix adapter crash on startup caused by http-cookie-agent@8.0.1 [#180](https://github.com/TA2k/ioBroker.nissan/issues/180)
+
 ### 0.1.20 (2026-09-21)
 - (bolliy) dependency and configuration updates
 - (bolliy) add Nissan Townstar support [#164](https://github.com/TA2k/ioBroker.nissan/issues/164).

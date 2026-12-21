@@ -1,4 +1,8 @@
 # Older changes
+## 0.1.17-alpha.0 (2025-11-22)
+- (bolliy) dependency and configuration updates
+- (bolliy) NPM: migration to trusted publishing
+
 ## 0.1.16 (2025-07-03)
 - (bolliy) dependency and configuration updates
 - (bolliy) ConnectEV: update API endpoint and enhance password encryption method

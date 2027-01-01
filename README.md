@@ -68,7 +68,7 @@ SRP (Secure Remote Password) login is not supported. There are currently no publ
 
 MIT License
 
-Copyright (c) 2021-2026 TA2k <tombox2020@gmail.com>
+Copyright (c) 2021-2027 TA2k <tombox2020@gmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
